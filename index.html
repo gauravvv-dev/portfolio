@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Personal portfolio of a BCA student and aspiring software developer. Showcasing projects, skills, and passion for coding." />
+  <meta name="keywords" content="BCA student, software developer, portfolio, web development, programming" />
+  <meta name="author" content="Alex Morgan" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='8' fill='%230c0c0e'/><text x='50' y='68' font-family='Arial Black,sans-serif' font-size='42' font-weight='900' text-anchor='middle' fill='%23e8b84b'>GY</text></svg>">
+  <title>Gaurav Yadav — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">GY<span class="accent">.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="toggle-icon sun">☀</span>
+          <span class="toggle-icon moon">◑</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ── HERO ── -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="grid-overlay"></div>
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal">Hello, World —</p>
+        <h1 class="hero-name reveal">Gaurav<br><em>Yadav</em></h1>
+        <p class="hero-title reveal">
+          BCA Student <span class="sep">|</span>
+          <span id="typingTarget" class="typed-text"></span><span class="cursor">|</span>
+        </p>
+        <p class="hero-tagline reveal">Turning curiosity into code — obsessed with clean logic,<br>elegant solutions,
+          and building things that actually work.</p>
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+        <div class="hero-scroll reveal">
+          <span>scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+      <div class="hero-deco">
+        <div class="deco-tag">&lt;dev /&gt;</div>
+        <div class="deco-counter"><span>01</span><span>→</span><span>∞</span></div>
+      </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-label reveal">01 — About</div>
+        <div class="about-grid">
+          <div class="about-text">
+            <h2 class="section-heading reveal">Crafting software,<br><em>one commit at a time.</em></h2>
+            <p class="reveal">I'm a <strong>first-year BCA student</strong> passionate about software development. I
+              spend my days diving into data structures, exploring algorithms, and building projects that challenge my
+              understanding of how computers think.</p>
+            <p class="reveal">My journey started with a simple curiosity — why does code work? That question led me from
+              writing my first "Hello World" to building functional applications, and I'm nowhere near done exploring.
+            </p>
+            <p class="reveal">My goal is to become a skilled full-stack developer who writes clean, efficient, and
+              maintainable code. I believe in learning by building, and failing faster to succeed sooner.</p>
+          </div>
+          <div class="about-stats reveal">
+            <div class="stat-card">
+              <span class="stat-num">1st</span>
+              <span class="stat-label">Year BCA</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">7+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">1</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">∞</span>
+              <span class="stat-label">Problems to Solve</span>
+            </div>
+            <div class="about-info">
+              <div class="info-row">
+                <span class="info-key">Education</span>
+                <span class="info-val">BCA — Computer Applications</span>
+              </div>
+              <div class="info-row">
+                <span class="info-key">Focus</span>
+                <span class="info-val">Software Development</span>
+              </div>
+              <div class="info-row">
+                <span class="info-key">Status</span>
+                <span class="info-val available">Open to Internships</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SKILLS ── -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-label reveal">02 — Skills</div>
+        <h2 class="section-heading reveal">The tools<br><em>in my arsenal.</em></h2>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal" data-level="85">
+            <div class="skill-icon">C</div>
+            <div class="skill-body">
+              <div class="skill-top">
+                <span class="skill-name">C Programming</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="85"></div>
+              </div>
+              <span class="skill-tag">Core Language</span>
+            </div>
+          </div>
+          <div class="skill-card reveal" data-level="75">
+            <div class="skill-icon">C++</div>
+            <div class="skill-body">
+              <div class="skill-top">
+                <span class="skill-name">C++</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="75"></div>
+              </div>
+              <span class="skill-tag">OOP & Systems</span>
+            </div>
+          </div>
+          <div class="skill-card reveal" data-level="90">
+            <div class="skill-icon">&lt;/&gt;</div>
+            <div class="skill-body">
+              <div class="skill-top">
+                <span class="skill-name">HTML</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="90"></div>
+              </div>
+              <span class="skill-tag">Markup</span>
+            </div>
+          </div>
+          <div class="skill-card reveal" data-level="80">
+            <div class="skill-icon">#</div>
+            <div class="skill-body">
+              <div class="skill-top">
+                <span class="skill-name">CSS</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="80"></div>
+              </div>
+              <span class="skill-tag">Styling</span>
+            </div>
+          </div>
+          <div class="skill-card reveal" data-level="55">
+            <div class="skill-icon">JS</div>
+            <div class="skill-body">
+              <div class="skill-top">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-pct">55%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="55"></div>
+              </div>
+              <span class="skill-tag learning">Learning</span>
+            </div>
+          </div>
+          <div class="skill-card reveal" data-level="60">
+            <div class="skill-icon">DS</div>
+            <div class="skill-body">
+              <div class="skill-top">
+                <span class="skill-name">Data Structures</span>
+                <span class="skill-pct">60%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="60"></div>
+              </div>
+              <span class="skill-tag">Fundamentals</span>
+            </div>
+          </div>
+          <div class="skill-card reveal" data-level="70">
+            <div class="skill-icon">⎇</div>
+            <div class="skill-body">
+              <div class="skill-top">
+                <span class="skill-name">Git & GitHub</span>
+                <span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="70"></div>
+              </div>
+              <span class="skill-tag">Version Control</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PROJECTS ── -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-label reveal">03 — Projects</div>
+        <h2 class="section-heading reveal">Things I've<br><em>built &amp; shipped.</em></h2>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="c">C / C++</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="js">JavaScript</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"><!--PROJECTS TEMPORARILY HIDDEN
+
+          <article class="project-card reveal" data-cat="c">
+            <div class="project-num">01</div>
+            <div class="project-body">
+              <h3 class="project-title">Student Record<br>Management System</h3>
+              <p class="project-desc">A command-line application to manage student data — add, update, delete, search records, and generate reports. Implements file I/O and linked list structures.</p>
+              <div class="project-tech">
+                <span>C++</span><span>File I/O</span><span>Linked Lists</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com" class="project-link" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="project-link demo" target="_blank" rel="noopener">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-cat="web js">
+            <div class="project-num">02</div>
+            <div class="project-body">
+              <h3 class="project-title">Sorting Algorithm<br>Visualizer</h3>
+              <p class="project-desc">An interactive web app that animates sorting algorithms in real-time. Supports Bubble, Selection, Insertion, and Merge Sort with speed controls and custom array sizes.</p>
+              <div class="project-tech">
+                <span>JavaScript</span><span>HTML Canvas</span><span>CSS</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com" class="project-link" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="project-link demo" target="_blank" rel="noopener">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-cat="web js">
+            <div class="project-num">03</div>
+            <div class="project-body">
+              <h3 class="project-title">Calculator<br>App</h3>
+              <p class="project-desc">A sleek, keyboard-accessible calculator with support for basic arithmetic, percentage, and expression history. Designed with a minimal dark UI and smooth button animations.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com" class="project-link" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="project-link demo" target="_blank" rel="noopener">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-cat="c">
+            <div class="project-num">04</div>
+            <div class="project-body">
+              <h3 class="project-title">Library Management<br>System</h3>
+              <p class="project-desc">Console application for managing a library — book catalog, issue/return tracking, member management and overdue fine calculation using C structures and file handling.</p>
+              <div class="project-tech">
+                <span>C++</span><span>Structures</span><span>File Handling</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com" class="project-link" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="project-link demo" target="_blank" rel="noopener">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-cat="web">
+            <div class="project-num">05</div>
+            <div class="project-body">
+              <h3 class="project-title">Portfolio<br>Website</h3>
+              <p class="project-desc">This very portfolio — hand-crafted with pure HTML, CSS and JavaScript. Features dark/light mode, typing animation, scroll reveals, and project filtering.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com" class="project-link" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="project-link demo" target="_blank" rel="noopener">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </article> -->
+          <div class="projects-placeholder reveal">
+            <h3>🚧 Projects Coming Soon</h3>
+            <p>
+              I'm currently working on exciting projects.
+              They will be published here soon.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+      </div>
+    </section>
+
+    <!-- ── RESUME ── -->
+    <section class="resume-sec section" id="resume">
+      <div class="container">
+        <div class="resume-box reveal">
+          <div class="resume-left">
+            <div class="section-label">04 — Resume</div>
+            <h2 class="section-heading">My experience,<br><em>on one page.</em></h2>
+            <p>A concise summary of my education, skills, and projects — ready for internship applications and
+              opportunities.</p>
+          </div>
+          <div class="resume-right">
+            <a href="assets/resume/Gaurav_Yadav_CV.pdf" class="btn btn-primary btn-large"
+              download="Gaurav_Yadav_CV.pdf">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Resume
+            </a>
+            <span class="resume-note">PDF · Updated Feb 2025</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-label reveal">05 — Contact</div>
+        <h2 class="section-heading reveal">Let's build<br><em>something together.</em></h2>
+        <p class="contact-sub reveal">Open to internships, collaborations, and interesting problems. Drop me a message.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a href="https://gauravcr7.vvs@gmail.com" class="contact-item">
+              <div class="contact-icon">✉</div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-val">gauravcr7.vvs@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/gaurav-yadav-875106338" class="contact-item" target="_blank"
+              rel="noopener">
+              <div class="contact-icon">in</div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-val">linkedin.com/in/gauravyadav</span>
+              </div>
+            </a>
+            <a href="https://github.com/gauravvv-dev" class="contact-item" target="_blank" rel="noopener">
+              <div class="contact-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-val">github.com/gauravyadav</span>
+              </div>
+            </a>
+          </div>
+
+          <form action="https://formsubmit.co/gauravcr7.vvs@email.com" method="POST" class="contact-form reveal">
+
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..."
+                required></textarea>
+            </div>
+
+            <!-- REQUIRED FOR FORMSUBMIT -->
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+
+            <button type="submit" class="btn btn-primary">
+              Send Message →
+            </button>
+
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">GY<span class="accent">.</span></span>
+        <span class="footer-copy">© 2025 Gaurav Yadav. Built with curiosity.</span>
+        <span class="footer-tech">HTML · CSS · JS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
